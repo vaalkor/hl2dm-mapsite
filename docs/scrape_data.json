@@ -958,7 +958,11 @@
       ],
       "Authors": [
         "Cezar917"
-      ]
+      ],
+      "RobRating": 1,
+      "RobLabels": [],
+      "RobComment": "arse",
+      "InitialRatingTimestamp": 1796421170
     },
     {
       "Name": "dm_minecart",
@@ -17369,7 +17373,11 @@
       ],
       "Authors": [
         "Gras33e"
-      ]
+      ],
+      "RobRating": 2,
+      "RobLabels": [],
+      "RobComment": "ass",
+      "InitialRatingTimestamp": 1796419738
     },
     {
       "Name": "Underdam",
@@ -50324,7 +50332,10 @@
             }
           ]
         }
-      ]
+      ],
+      "RobRating": 3.5,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796421558
     },
     {
       "Name": "dm_paintball_pancakes",
@@ -52485,7 +52496,10 @@
             }
           ]
         }
-      ]
+      ],
+      "RobRating": 3,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796422287
     },
     {
       "Name": "dm_neo_pushwall",
@@ -58860,7 +58874,12 @@
       ],
       "Authors": [
         "Tommytoy"
-      ]
+      ],
+      "RobRating": -0.5,
+      "RobLabels": [
+        "CausesCrash"
+      ],
+      "InitialRatingTimestamp": 1796419820
     },
     {
       "Name": "dm_offshore_beta1a",
@@ -63990,7 +64009,10 @@
       ],
       "Authors": [
         "tomrudderham"
-      ]
+      ],
+      "RobRating": 2.5,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796423358
     },
     {
       "Name": "dm_minibox",
@@ -84993,7 +85015,10 @@
             }
           ]
         }
-      ]
+      ],
+      "RobRating": 3,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796420803
     },
     {
       "Name": "dm_tonysbarbershop",
@@ -91530,7 +91555,13 @@
       ],
       "Authors": [
         "The Sanctuary UK"
-      ]
+      ],
+      "RobRating": 2,
+      "RobLabels": [
+        "Beautiful"
+      ],
+      "RobComment": "Very cool looking map. Boring to play though.",
+      "InitialRatingTimestamp": 1796423825
     },
     {
       "Name": "combine base",
@@ -93486,7 +93517,12 @@
       ],
       "Authors": [
         "Cellarmation"
-      ]
+      ],
+      "RobRating": 4,
+      "RobLabels": [
+        "UniqueMechanic"
+      ],
+      "InitialRatingTimestamp": 1796423001
     },
     {
       "Name": "DM_Gulch",
@@ -94264,7 +94300,10 @@
       ],
       "Authors": [
         "Nick Herbert"
-      ]
+      ],
+      "RobRating": 2,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796421014
     },
     {
       "Name": "dm_simplex",
