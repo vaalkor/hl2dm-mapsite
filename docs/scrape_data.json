@@ -57764,7 +57764,10 @@
       ],
       "Authors": [
         "Redneck"
-      ]
+      ],
+      "RobRating": 2,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796513832
     },
     {
       "Name": "dmt1_tangible",
@@ -58188,7 +58191,10 @@
       ],
       "Authors": [
         "Pig Popper"
-      ]
+      ],
+      "RobRating": 1.5,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796512036
     },
     {
       "Name": "thermalsource_otd",
@@ -72547,7 +72553,10 @@
       ],
       "Authors": [
         "drakon"
-      ]
+      ],
+      "RobRating": 3,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796513445
     },
     {
       "Name": "dm_detritus_v2",
@@ -76282,7 +76291,10 @@
       ],
       "Authors": [
         "hereje"
-      ]
+      ],
+      "RobRating": 2,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796512474
     },
     {
       "Name": "dm_insurgence",
@@ -77196,7 +77208,13 @@
       ],
       "Authors": [
         "~Â¤~Â¤~ Unkonwn author ~Â¤~Â¤~"
-      ]
+      ],
+      "RobRating": 2,
+      "RobLabels": [
+        "Rats"
+      ],
+      "RobComment": "Eh, the lighting is too dark. ",
+      "InitialRatingTimestamp": 1796513687
     },
     {
       "Name": "dm_base_1",
