@@ -1896,7 +1896,11 @@
       ],
       "Authors": [
         "maxalotl9"
-      ]
+      ],
+      "RobRating": -0.5,
+      "RobLabels": [],
+      "RobComment": "Failed extract",
+      "InitialRatingTimestamp": 1796560906
     },
     {
       "Name": "dm_capsule",
@@ -3306,7 +3310,17 @@
       ],
       "Authors": [
         "Viperbird"
-      ]
+      ],
+      "RobScreenshots": [
+        {
+          "id": "7b6c83da-5ba4-407a-a732-662a137fa26c",
+          "path": "images/screenshots/7b6c83da-5ba4-407a-a732-662a137fa26c.png"
+        }
+      ],
+      "RobRating": 4,
+      "RobLabels": [],
+      "RobComment": "Super cool map loads of little fun things and teleporters and jump pads and what have you.",
+      "InitialRatingTimestamp": 1796562432
     },
     {
       "Name": "dm_uplink_rc2",
@@ -9957,7 +9971,13 @@
       ],
       "Authors": [
         "SALO POWER"
-      ]
+      ],
+      "RobRating": 2.5,
+      "RobLabels": [
+        "Remake"
+      ],
+      "InitialRatingTimestamp": 1796561675,
+      "RobComment": "Black mesa map"
     },
     {
       "Name": "1v1_Backyard_Launch",
@@ -19203,7 +19223,10 @@
       ],
       "Authors": [
         "AlcyToronto"
-      ]
+      ],
+      "RobRating": 3,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796561353
     },
     {
       "Name": "dm_aerowalk",
@@ -19348,7 +19371,11 @@
       ],
       "Authors": [
         "PurplePejorative"
-      ]
+      ],
+      "RobRating": 1,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796559356,
+      "RobComment": "Boring as rocks"
     },
     {
       "Name": "dm_school_zsch",
@@ -56092,7 +56119,10 @@
       ],
       "Authors": [
         "Tw1tch"
-      ]
+      ],
+      "RobRating": 3.5,
+      "RobLabels": [],
+      "InitialRatingTimestamp": 1796560646
     },
     {
       "Name": "dm_killbox_d0lph3",
@@ -70518,7 +70548,11 @@
       ],
       "Authors": [
         "[fat66]flabby elbows"
-      ]
+      ],
+      "RobRating": 1,
+      "RobLabels": [],
+      "RobComment": "Fullbright lighting burning my eye sockets",
+      "InitialRatingTimestamp": 1796561838
     },
     {
       "Name": "dm_hellsdistrict",
@@ -78706,7 +78740,11 @@
       ],
       "Authors": [
         "iZihbO"
-      ]
+      ],
+      "RobRating": 4,
+      "RobLabels": [],
+      "RobComment": "Cool map! Simple but very fun. Nice geometry.",
+      "InitialRatingTimestamp": 1796560139
     },
     {
       "Name": "dm_matar",
@@ -86979,7 +87017,11 @@
       ],
       "Authors": [
         "Shrapnel Cruz"
-      ]
+      ],
+      "RobRating": 2.5,
+      "RobLabels": [],
+      "RobComment": "ehhh bit bland",
+      "InitialRatingTimestamp": 1796560862
     },
     {
       "Name": "dm_fusionreactor",
